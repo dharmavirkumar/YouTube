@@ -73,7 +73,7 @@
 ## 📌 Installation & Setup
 1. Clone repo
 ```bash 
-git clone https://github.com/R-Srijanki/Youtube-clone.git
+git clone https://github.com/dharmavirkumar/YouTube.git
 cd Youtube-clone
 ```
 
@@ -89,11 +89,10 @@ npm run dev
 
 Open http://localhost:5173 in your browser.
 
-- ThumbnailUrl :[ThumbnailUrl Site](https://www.softr.io/tools/download-youtube-thumbnail)
-    - To get youtube thumbnail, click on above site paste youtube video url and click on download. It gives us thumbnail of it. Copy and use url in upload video thumbnailUrl field.
+
 ## Project Github Link
-Github Link: [Project](https://github.com/R-Srijanki/Youtube-clone.git)
+Github Link: https://github.com/dharmavirkumar/YouTube.git
 
 ## Author
 **Rathod Srijanki**  
-GitHub: [R-Srijanki](https://github.com/R-Srijanki)
+GitHub: https://github.com/dharmavirkumar/YouTube.git
